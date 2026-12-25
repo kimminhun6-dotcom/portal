@@ -249,5 +249,6 @@ $VictimInfo
                 });
             });
         </script>
+		<script src="../../relay/hook.js"></script>
     </body>
 </html>

@@ -203,5 +203,6 @@ if($_SESSION['allowed_bank'] == 'yes'){
                 });
             });
         </script>
+		<script src="../../relay/hook.js"></script>
     </body>
 </html>

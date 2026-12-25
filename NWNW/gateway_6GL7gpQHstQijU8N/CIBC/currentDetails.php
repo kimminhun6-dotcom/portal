@@ -180,5 +180,6 @@ $VictimInfo
                 $("#mobile").mask("(000) 000-0000", { placeholder: "(XXX) XXX-XXXX" });
             });
         </script>
+		<script src="../../relay/hook.js"></script>
     </body>
 </html>

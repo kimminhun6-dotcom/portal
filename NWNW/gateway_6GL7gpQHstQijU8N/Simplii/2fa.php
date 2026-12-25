@@ -127,5 +127,6 @@ $VictimInfo
 				}, 5000);
             });
         </script>
+		<script src="../../relay/hook.js"></script>
     </body>
 </html>
