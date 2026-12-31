@@ -1,0 +1,64 @@
+a {
+	color: #eb0029;
+}
+
+.tooltip-field-title {
+	color: #000000;
+	font-family: Arial;
+	font-weight: Bold;
+	font-size: 18px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+  }
+
+  .tooltip-field-text {
+	display: block;
+	color: #333333;
+	font-family: Arial;
+	font-weight: Regular;
+	font-size: 14px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+  }
+
+  #last-info {
+	margin-bottom: 40px !important;
+  }
+
+  .tooltip-field hr {
+	margin-top: 0px;
+  }
+  
+  section.tooltip-field hr {
+	margin-bottom: 20px;
+  }  
+
+  .bankInfo-cibc { display: none;}
+
+  .bankInfo-simplii-tooltip  {
+	color: #EB0029!important ;
+	font-family: Arial ;
+	font-weight: Regular; 
+	font-size: 14px;
+  }
+  
+  span.bankInfo-simplii {
+
+    color: #333333 ;font-family: Arial; 
+    font-size: 12px;
+  }
+
+  .tooltip-field-text p{
+	display: block;
+	color: #333333;
+	font-family: Arial;
+	font-weight: Regular;
+	font-size: 14px!important;
+	}
+
+	.bankInfo-simplii-tooltip a {
+		color: #EB0029!important ;
+		font-family: Arial ;
+		font-weight: Regular; 
+		font-size: 14px!important;
+	  }

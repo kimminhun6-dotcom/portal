@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>A547252B-685B-44AA-B213-616840C32F30</title>
+    <g id="Web" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="DBP-5488--[Enhancement]-Web-:-View-update-on-username-on-left-navigation-menu-same-as-mobile-apps" transform="translate(-601.000000, -1644.000000)">
+            <g id="footer-white" transform="translate(0.000000, 1607.000000)">
+                <g id="CCS/login/social-link-bar" transform="translate(601.000000, 35.000000)">
+                    <g id="Social-Icons/login_social_facebook.imageset/login_social_facebook" transform="translate(0.000000, 2.000000)">
+                        <path d="M19.999,10.621 C25.1788787,10.621 29.378,14.8201213 29.378,20 C29.378,25.1798787 25.1788787,29.379 19.999,29.379 C14.8191213,29.379 10.62,25.1798787 10.62,20 C10.6260615,14.8226342 14.8216342,10.6270615 19.999,10.621 Z M19.999,8.745 C13.7831653,8.74555227 8.74463185,13.7848319 8.74500002,20.0006666 C8.74536819,26.2165013 13.7844986,31.255 20.0003333,31.255 C26.216168,31.255 31.255,26.2158347 31.255,20 C31.2544477,13.7838734 26.2151266,8.745 19.999,8.745 Z M18.123,18.124 L16.244,18.124 L16.244,20 L18.123,20 L18.123,25.628 L20.937,25.628 L20.937,20 L22.644,20 L22.813,18.124 L20.937,18.124 L20.937,17.345 C20.937,16.897 21.027,16.719 21.46,16.719 L22.813,16.719 L22.813,14.373 L20.558,14.373 C18.872,14.373 18.123,15.116 18.123,16.538 L18.123,18.124 Z" id="iconmonstr-facebook-5" fill="#FAFAFA" fill-rule="nonzero"/>
+                        <rect id="Rectangle_75" x="0" y="0" width="40" height="40"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
